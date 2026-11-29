@@ -174,6 +174,6 @@ RESEND_API_KEY=                    # Resend.com API key
 
 ## Deploy na Vercel e colaboração
 
-- Projeto novo na Vercel: `buildMachineType=standard` e `elasticConcurrencyEnabled=false` (skill `/vercel-cost-control`).
+- Projeto novo na Vercel: `buildMachineType=standard` e `elasticConcurrencyEnabled=false` (skill `/vercel-cost-control`). Detalhe, script de PATCH e tabela de preços: `docs/vercel-custos.md`.
 - Plano de trabalho colaborativo (gaps, isolamento de DB em preview, prioridades): `docs/plano-colaboracao.md`.
 - Nao commitar `.claude/settings.local.json` (permissões locais do Claude Code, já no `.gitignore`).
