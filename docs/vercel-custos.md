@@ -15,9 +15,9 @@ Isso NAO e config do repo (nao vai pro `vercel.json`). E setting do Vercel, por 
 
 ```bash
 python3 << 'PY'
-import json, urllib.request
-TOKEN = json.load(open('/Users/aadedavid/Library/Application Support/com.vercel.cli/auth.json'))['token']
-TEAM_ID = 'aadedavid-gmailcoms-projects'
+import json, os, urllib.request
+TOKEN = json.load(open(os.path.expanduser('~/Library/Application Support/com.vercel.cli/auth.json')))['token']
+TEAM_ID = 'SEU_TIME'
 pid = json.load(open('.vercel/project.json'))['projectId']
 body = json.dumps({'resourceConfig': {'buildMachineType': 'standard', 'elasticConcurrencyEnabled': False}}).encode()
 r = urllib.request.Request(f'https://api.vercel.com/v9/projects/{pid}?teamId={TEAM_ID}',

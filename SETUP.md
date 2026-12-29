@@ -210,7 +210,7 @@ git push origin staging
 
 O script `duplicate-vercel-envs.mjs` adiciona `"preview"` ao `target` de todas as envs prod-only via API Vercel (precisa `vercel login` feito).
 
-**Workflow completo** (skill dedicada): `/vercel-preview-env` — cria branch + duplica envs + valida build + retorna URL shareable. Use quando "quero um ambiente de staging isolado".
+**Atenção:** o script copia também os segredos de produção, como `MONGODB_URI` e `GITHUB_PERSONAL_ACCESS_TOKEN`. O preview passa a ler e gravar no banco e no repo de produção. Se outras pessoas têm acesso ao preview, use um banco e um token separados.
 
 Ver também `TINACMS-INTEGRATION.md §5.3.1` pra tradeoffs entre staging compartilhado vs infra isolada.
 

@@ -12,16 +12,13 @@
 7. **Fato ou suposição:** marcar [FATO] com fonte ou [ASSUMPÇÃO] com a checagem que falta.
 8. **Delegação herda este núcleo:** todo brief de subagente ou de sessão nova aponta para esta seção e diz o tier escolhido.
 
-## PRD Completo
-
-Referencia obrigatoria: `~/.claude/memory/PRD-SITE-STARTER.md`
-Contem: arquitetura, stack, AI discoverability, compliance, checklist de lancamento.
+Repo público: tudo que um agente precisa está aqui. Não citar arquivo de `~/.claude`, caminho de máquina nem repo privado.
 
 ## Stack
 
 | Camada | Tecnologia | Porta dev |
 |--------|-----------|-----------|
-| Frontend | Next.js 16+ App Router + Tailwind + Shadcn/UI | 3010 |
+| Frontend | Next.js 15 App Router + Tailwind CSS 4 | 3010 |
 | CMS | TinaCMS self-hosted (visual editing WYSIWYG) | 4001 (admin) |
 | i18n | next-intl (locale prefix always) | — |
 | Auth | NextAuth (credentials + Google OAuth) | — |
@@ -154,7 +151,7 @@ RESEND_API_KEY=                    # Resend.com API key
 | `TINACMS-INTEGRATION.md` | Guia completo (500+ linhas): arquitetura, patterns, setup checklist, debugging, CSS/estilos, alternativas OSS |
 | `SETUP.md` | Setup inicial de novo projeto |
 | `docs/plano-colaboracao.md` | Gaps e plano para trabalho em paralelo (CI, preview deploys, branch protection), ainda não implementado |
-| `~/.claude/memory/PRD-SITE-STARTER.md` | PRD completo com arquitetura, stack, AI discoverability |
+| `README.md` e `README.pt-BR.md` | Apresentação do template em inglês e português |
 
 ## Arquivos Criticos
 
@@ -169,11 +166,11 @@ RESEND_API_KEY=                    # Resend.com API key
 | `tina/database.ts` | Dual-mode DB (local/MongoDB) |
 | `tina/collections/theme.ts` | Theme visual (cores, fontes via color picker) (não existe na `main` em 21/11/2026) |
 | `tina/collections/settings.ts` | Nav, emails, footer, social |
-| `middleware.ts` | i18n routing (next-intl) |
+| `src/middleware.ts` | i18n routing (next-intl) |
 | `vercel.json` | Build: "tinacms build && next build" |
 
 ## Deploy na Vercel e colaboração
 
-- Projeto novo na Vercel: `buildMachineType=standard` e `elasticConcurrencyEnabled=false` (skill `/vercel-cost-control`). Detalhe, script de PATCH e tabela de preços: `docs/vercel-custos.md`.
+- Projeto novo na Vercel: `buildMachineType=standard` e `elasticConcurrencyEnabled=false`. Detalhe, script de PATCH e tabela de preços: `docs/vercel-custos.md`.
 - Plano de trabalho colaborativo (gaps, isolamento de DB em preview, prioridades): `docs/plano-colaboracao.md`.
 - Nao commitar `.claude/settings.local.json` (permissões locais do Claude Code, já no `.gitignore`).
