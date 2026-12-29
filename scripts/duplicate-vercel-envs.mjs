@@ -18,8 +18,7 @@
  *   - Projeto linkado (.vercel/project.json existe na cwd)
  *
  * Referências:
- *   - Skill /vercel-preview-env (workflow completo pra criar staging)
- *   - Skill /tinacms-debug Fix J (problema específico TinaCMS)
+ *   - SETUP.md, passo 8.1 (staging)
  *   - TINACMS-INTEGRATION.md §5.3 (dual-mode database)
  */
 

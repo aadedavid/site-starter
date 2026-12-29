@@ -374,8 +374,8 @@ branch dedicado.
 | **Envs duplicadas prod→preview** | CMS funcional 100% | Validar edits de conteúdo antes de prod |
 | **Infra isolada** (Mongo + GH separados) | 100% safe, sem risco de contaminar prod | Time grande, previews frequentes de schema |
 
-Guia passo-a-passo pra criar staging end-to-end: ver skill
-[`/vercel-preview-env`](~/.claude/skills/vercel-preview-env/SKILL.md).
+Guia passo-a-passo pra criar staging end-to-end: ver
+[`SETUP.md`, passo 8.1](SETUP.md).
 
 ### 5.4 Autenticação em produção
 
